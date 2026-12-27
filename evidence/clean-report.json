@@ -1,0 +1,13 @@
+{
+  "cell_records": 6,
+  "findings": [],
+  "findings_by_code": {},
+  "findings_total": 0,
+  "findings_truncated": false,
+  "formula_records": 3,
+  "references_declared": 4,
+  "scope": "supplied normalized manifest only",
+  "sheets_declared": 2,
+  "status": "PASS",
+  "unique_formula_references_resolved": 4
+}

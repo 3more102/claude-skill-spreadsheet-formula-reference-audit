@@ -1,0 +1,55 @@
+test_absolute_reference_not_normalized (test_audit.AuditCLI.test_absolute_reference_not_normalized) ... ok
+test_ambiguous_target_not_cycle (test_audit.AuditCLI.test_ambiguous_target_not_cycle) ... ok
+test_bad_reference_shape (test_audit.AuditCLI.test_bad_reference_shape) ... ok
+test_blank_references_invalid (test_audit.AuditCLI.test_blank_references_invalid) ... ok
+test_blank_sheet_name (test_audit.AuditCLI.test_blank_sheet_name) ... ok
+test_byte_limit (test_audit.AuditCLI.test_byte_limit) ... ok
+test_case_sensitive_name (test_audit.AuditCLI.test_case_sensitive_name) ... ok
+test_clean_fixture (test_audit.AuditCLI.test_clean_fixture) ... ok
+test_column_out_of_range (test_audit.AuditCLI.test_column_out_of_range) ... ok
+test_conflicts_fixture (test_audit.AuditCLI.test_conflicts_fixture) ... ok
+test_constant_formula (test_audit.AuditCLI.test_constant_formula) ... ok
+test_control_sheet_name (test_audit.AuditCLI.test_control_sheet_name) ... ok
+test_cross_sheet_cycle (test_audit.AuditCLI.test_cross_sheet_cycle) ... ok
+test_diamond_acyclic (test_audit.AuditCLI.test_diamond_acyclic) ... ok
+test_directory (test_audit.AuditCLI.test_directory) ... ok
+test_duplicate_cell (test_audit.AuditCLI.test_duplicate_cell) ... ok
+test_duplicate_edge (test_audit.AuditCLI.test_duplicate_edge) ... ok
+test_duplicate_json_key (test_audit.AuditCLI.test_duplicate_json_key) ... ok
+test_duplicate_sheet (test_audit.AuditCLI.test_duplicate_sheet) ... ok
+test_empty_inventory (test_audit.AuditCLI.test_empty_inventory) ... ok
+test_excessive_nesting (test_audit.AuditCLI.test_excessive_nesting) ... ok
+test_extra_top_level (test_audit.AuditCLI.test_extra_top_level) ... ok
+test_findings_truncated (test_audit.AuditCLI.test_findings_truncated) ... ok
+test_grid_upper_boundary (test_audit.AuditCLI.test_grid_upper_boundary) ... ok
+test_incomplete_record (test_audit.AuditCLI.test_incomplete_record) ... ok
+test_independent_components (test_audit.AuditCLI.test_independent_components) ... ok
+test_intentional_blank (test_audit.AuditCLI.test_intentional_blank) ... ok
+test_invalid_utf8 (test_audit.AuditCLI.test_invalid_utf8) ... ok
+test_iterative_deep_chain (test_audit.AuditCLI.test_iterative_deep_chain) ... ok
+test_large_cycle_truncates_members_not_size (test_audit.AuditCLI.test_large_cycle_truncates_members_not_size) ... ok
+test_literal_references_invalid (test_audit.AuditCLI.test_literal_references_invalid) ... ok
+test_lowercase_cell (test_audit.AuditCLI.test_lowercase_cell) ... ok
+test_missing_cell (test_audit.AuditCLI.test_missing_cell) ... ok
+test_missing_path (test_audit.AuditCLI.test_missing_path) ... ok
+test_missing_sheet (test_audit.AuditCLI.test_missing_sheet) ... ok
+test_no_formula (test_audit.AuditCLI.test_no_formula) ... ok
+test_nonfinite_json (test_audit.AuditCLI.test_nonfinite_json) ... ok
+test_reference_range_not_supported (test_audit.AuditCLI.test_reference_range_not_supported) ... ok
+test_repeat_exact_output (test_audit.AuditCLI.test_repeat_exact_output) ... ok
+test_row_out_of_range (test_audit.AuditCLI.test_row_out_of_range) ... ok
+test_scc_not_ordered_path (test_audit.AuditCLI.test_scc_not_ordered_path) ... ok
+test_schema_mismatch (test_audit.AuditCLI.test_schema_mismatch) ... ok
+test_self_cycle (test_audit.AuditCLI.test_self_cycle) ... ok
+test_sheet_limit (test_audit.AuditCLI.test_sheet_limit) ... ok
+test_symlink (test_audit.AuditCLI.test_symlink) ... ok
+test_three_node_cycle (test_audit.AuditCLI.test_three_node_cycle) ... ok
+test_undeclared_cell_sheet (test_audit.AuditCLI.test_undeclared_cell_sheet) ... ok
+test_unicode_sheet (test_audit.AuditCLI.test_unicode_sheet) ... ok
+test_unknown_kind (test_audit.AuditCLI.test_unknown_kind) ... ok
+test_zero_padded_address (test_audit.AuditCLI.test_zero_padded_address) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 4.050s
+
+OK

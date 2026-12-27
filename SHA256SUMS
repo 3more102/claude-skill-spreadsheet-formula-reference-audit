@@ -1,0 +1,10 @@
+95e40f19f814bfa5fdf1ac186fba9299e0dfec5c2682b13efd25ccf8085cec70  ./.claude/skills/spreadsheet-formula-reference-audit/SKILL.md
+22ec6cb3129e72f1951c0ae2c323a1d39b05e861858dff3aa554687b1ad0a65a  ./.claude/skills/spreadsheet-formula-reference-audit/references/manifest.md
+e06f1cae5ed72a169fd17485e226f43cdd4ec45971498f726ed0742e27b9deae  ./.claude/skills/spreadsheet-formula-reference-audit/scripts/audit.py
+990243d5e809108cea05b37240ab7044cc04169dac2db5b5aa7967aecd625ec6  ./README.md
+09bf7c3fadb90d98a56c1de15c34e88ac724764a18008c1986d3d3a2b2ba1934  ./evidence/clean-report.json
+281b46fc9162eac40c9377ba9d7d423ba40d5fc3865c37a0ef2b721fc77d2b8e  ./evidence/conflicts-report.json
+da31700ceca83244a215f15640265b8110270a9d9dcfb737f53d6018da5271bf  ./evidence/native-cli-tests.txt
+6675a6fbb5ac2eb33bd8048d77de7e4a8144c369fd2e516f623f469039c09558  ./examples/clean.json
+50193461c7a5348bd92d66fe1b7e3ed4ba4c0e1ac731ae0a105a30f22197a6e4  ./examples/conflicts.json
+eb5deb661f423837367f6d31c98d731fcade21039e5ae445514aeb26b9947b07  ./tests/test_audit.py

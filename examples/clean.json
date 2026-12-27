@@ -1,0 +1,63 @@
+{
+  "schema": "formula-references-v1",
+  "sheets": [
+    "Inputs",
+    "Model"
+  ],
+  "cells": [
+    {
+      "sheet": "Inputs",
+      "cell": "B1",
+      "kind": "literal",
+      "references": []
+    },
+    {
+      "sheet": "Inputs",
+      "cell": "B2",
+      "kind": "literal",
+      "references": []
+    },
+    {
+      "sheet": "Inputs",
+      "cell": "B3",
+      "kind": "blank",
+      "references": []
+    },
+    {
+      "sheet": "Model",
+      "cell": "A1",
+      "kind": "formula",
+      "references": [
+        {
+          "sheet": "Inputs",
+          "cell": "B1"
+        },
+        {
+          "sheet": "Inputs",
+          "cell": "B3"
+        }
+      ]
+    },
+    {
+      "sheet": "Model",
+      "cell": "A2",
+      "kind": "formula",
+      "references": [
+        {
+          "sheet": "Model",
+          "cell": "A1"
+        },
+        {
+          "sheet": "Inputs",
+          "cell": "B2"
+        }
+      ]
+    },
+    {
+      "sheet": "Model",
+      "cell": "A3",
+      "kind": "formula",
+      "references": []
+    }
+  ]
+}
